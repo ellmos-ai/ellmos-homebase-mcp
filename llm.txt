@@ -2,7 +2,7 @@
 
 > Compact AI discovery entrypoint — full manifest: [llms.txt](llms.txt)
 
-Canonical repository: https://github.com/ellmos-ai/ellmos-homebase-mcp
+Canonical repository: https://github.com/open201miles/homebase-mcp
 Package (npm): https://www.npmjs.com/package/ellmos-homebase-mcp
 License: MIT (`LICENSE`, `NOTICE`, `THIRD_PARTY_LICENSES.md`)
 

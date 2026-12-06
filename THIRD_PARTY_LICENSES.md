@@ -1,6 +1,6 @@
 # Third-Party License Review & Level 1 SBOM
 
-> **Project:** `ellmos-ai/ellmos-homebase-mcp`<br>
+> **Project:** `open201miles/homebase-mcp`<br>
 > **Audited:** Stand: 2026-09-21 (Re-verified Stand: 2026-09-26, Re-audited Stand: 2026-09-29, Re-audited Stand: 2026-10-02)<br>
 > **Repository License:** [MIT License](LICENSE)<br>
 > **Attribution:** [NOTICE](NOTICE) | Text Inventory: [THIRD_PARTY_LICENSES.txt](THIRD_PARTY_LICENSES.txt)<br>
@@ -68,10 +68,10 @@ The npm package does not vendor Node dependencies; they are resolved and install
 | Source | License | Architectural Synergies |
 |---|---|---|
 | `modelcontextprotocol/python-sdk` | MIT | Reference architecture for stdio MCP JSON-RPC protocol handling; decoupled via standard library. |
-| `ellmos-ai/gardener` | MIT | Conceptual baseline for minimalist database-driven LLM OS memory and state. |
+| `open201miles/gardener` | MIT | Conceptual baseline for minimalist database-driven LLM OS memory and state. |
 | `ellmos-ai/rinnsal` | MIT | Reference for agentic memory queues, connectors, and automation primitives. |
 | `ellmos-ai/bach` | MIT | Core local-first operating system and tooling harness for local LLM models. |
-| `ellmos-ai/sqlite-transit-sync` | MIT | Zero-dependency SQLite schema migration & replication protocol. |
+| `open201miles/sqlite-transit-sync` | MIT | Zero-dependency SQLite schema migration & replication protocol. |
 
 ---
 
