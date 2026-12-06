@@ -5,13 +5,13 @@
   "type": "commonjs",
   "license": "MIT",
   "author": "Lukas Geiger",
-  "homepage": "https://github.com/ellmos-ai/ellmos-homebase-mcp#readme",
+  "homepage": "https://github.com/open201miles/homebase-mcp#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ellmos-ai/ellmos-homebase-mcp.git"
+    "url": "git+https://github.com/open201miles/homebase-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/ellmos-ai/ellmos-homebase-mcp/issues"
+    "url": "https://github.com/open201miles/homebase-mcp/issues"
   },
   "bin": {
     "ellmos-homebase": "bin/ellmos-homebase.js"

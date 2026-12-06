@@ -4,11 +4,11 @@
   "version": "0.1.0-alpha.29",
   "title": "ellmos Homebase",
   "description": "Local-first LLM orchestration: memory, knowledge, state, routing, swarm, API discovery, plugins.",
-  "websiteUrl": "https://github.com/ellmos-ai/ellmos-homebase-mcp",
+  "websiteUrl": "https://github.com/open201miles/homebase-mcp",
   "repository": {
-    "url": "https://github.com/ellmos-ai/ellmos-homebase-mcp",
+    "url": "https://github.com/open201miles/homebase-mcp",
     "source": "github",
-    "id": "ellmos-ai/ellmos-homebase-mcp"
+    "id": "open201miles/homebase-mcp"
   },
   "packages": [
     {

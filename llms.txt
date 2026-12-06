@@ -1,6 +1,6 @@
 # ellmos-homebase-mcp
 
-Canonical repository: https://github.com/ellmos-ai/ellmos-homebase-mcp
+Canonical repository: https://github.com/open201miles/homebase-mcp
 Package: https://www.npmjs.com/package/ellmos-homebase-mcp
 License: MIT
 Attribution: NOTICE
@@ -52,7 +52,7 @@ Tool namespace groups:
 
 ## Related projects
 
-- [agent-ops-stack](https://github.com/ellmos-ai/agent-ops-stack): Manifest-based Git fetch blueprint; its manifest lists Homebase as `homebase-mcp` with the declared `mcp-runtime`, `memory-facade`, and `task-facade` labels. Follow Homebase's setup instructions.
+- [agent-ops-stack](https://github.com/open201miles/agent-ops-stack): Manifest-based Git fetch blueprint; its manifest lists Homebase as `homebase-mcp` with the declared `mcp-runtime`, `memory-facade`, and `task-facade` labels. Follow Homebase's setup instructions.
 
 ## Audience
 

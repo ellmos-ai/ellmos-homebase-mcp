@@ -1,7 +1,7 @@
 ================================================================================
 ELLMOS-AI / ELLMOS-HOMEBASE-MCP — DISCOVERABILITY & MARKETING LOG
 ================================================================================
-Repository: https://github.com/ellmos-ai/ellmos-homebase-mcp
+Repository: https://github.com/open201miles/homebase-mcp
 Project Name: ellmos-homebase-mcp (Distribution: ellmos-homebase-mcp on npm)
 Umbrella Ecosystem: open-bricks (https://github.com/open-bricks)
 Architecture Domain: Local-First LLM Orchestration & Capability Stack (Stdio MCP Server)
@@ -278,9 +278,9 @@ multi-module MCP orchestration server.
     - VIEW 4 / SICHT 4: Air-Gap Defense Perimeter, RunAsInvoker & Zero-Egress Boundary (INV-LOCAL-01..INV-SLA-10).
 - PEP 621 Metadata Alignment (pyproject.toml):
   * Registered canonical Level 1 SBOM endpoints in project.urls:
-    - "Level 1 SBOM" -> https://github.com/ellmos-ai/ellmos-homebase-mcp/blob/main/THIRD_PARTY_LICENSES.md
-    - "Level 1 SBOM (Text)" -> https://github.com/ellmos-ai/ellmos-homebase-mcp/blob/main/THIRD_PARTY_LICENSES.txt
-    - "Plain-Text License" -> https://github.com/ellmos-ai/ellmos-homebase-mcp/blob/main/LICENSE
+    - "Level 1 SBOM" -> https://github.com/open201miles/homebase-mcp/blob/main/THIRD_PARTY_LICENSES.md
+    - "Level 1 SBOM (Text)" -> https://github.com/open201miles/homebase-mcp/blob/main/THIRD_PARTY_LICENSES.txt
+    - "Plain-Text License" -> https://github.com/open201miles/homebase-mcp/blob/main/LICENSE
 - Level 1 SBOM Re-Audit & Attribution Currency:
   * Re-audited THIRD_PARTY_LICENSES.md and THIRD_PARTY_LICENSES.txt to Stand: 2026-10-02.
   * Re-verified 100% permissive licensing (MIT, Apache-2.0, BSD-2-Clause, PSFL-2.0), zero-copyleft standard

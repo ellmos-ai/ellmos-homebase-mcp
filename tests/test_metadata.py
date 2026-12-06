@@ -245,9 +245,9 @@ def test_readme_ecosystem_table_parity():
 def test_package_json_repository_and_homepage_urls():
     package = json.loads((REPO_ROOT / "package.json").read_text(encoding="utf-8"))
     assert "repository" in package
-    assert "ellmos-ai/ellmos-homebase-mcp" in str(package["repository"])
+    assert "open201miles/homebase-mcp" in str(package["repository"])
     assert "homepage" in package
-    assert "ellmos-ai/ellmos-homebase-mcp" in str(package["homepage"])
+    assert "open201miles/homebase-mcp" in str(package["homepage"])
 
 
 def test_gitignore_hygiene():
